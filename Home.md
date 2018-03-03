@@ -58,7 +58,7 @@ Milestone 3
 For milestone 2 we will improve the style and appearance of the web page to make it more appealing and easier to use. If time permits we will introduce a ranking system for teams by ranking teams based off of wins and losses and provide leaderboards for teams in the users area. We will also work on fixing bugs introduced in the first two milestones and testing the app for weaknesses. 
 
 Mockup
-
+![](https://imgur.com/a/4MqTG)
 
 User Stories
 
