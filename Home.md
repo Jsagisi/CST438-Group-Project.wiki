@@ -41,7 +41,7 @@ Database: MongoDB
 Mongo will be our database to store map information such as coordinates of parks, team owned locations, and locations of all map markers. The database will also store all user info such as login info, teams, friends, and stats. Our server will exchange database information between the client and database. Mongodb stores data as JSON which makes it easily passable through HTTP messages.
 Map
 We will use Google Maps API to display the map on the front end and easily display markers and images on the map
-
+![](https://github.com/Jsagisi/CST438-Group-Project/blob/master/design.jpg)
  
 
 
