@@ -96,8 +96,8 @@ User Story #6) As a user I should be able to report scores of games played so th
 * A user match history can be shown.
 
 User story #7) As a user I should be able to choose a casual match or competitive mode so that there is varying levels of competition.
-The best team on competitive matches will be able to see their logo displayed on the park based on game type.
-Casual mode will have the option to randomize teams.
+* The best team on competitive matches will be able to see their logo displayed on the park based on game type.
+* Casual mode will have the option to randomize teams.
 
 User story #8) As a user I should be a able to notify people that someone’s looking for a game so that it increases the chances of finding a game.
 Users will be notified what park is requesting games.
@@ -105,14 +105,14 @@ Information on the sport and game mode is shown.
 Having options to turn off notifications.
 
 User story #9) As a user I should be able to form a team with other users so that we can compete with other teams in our area and track our statistics
-A “find team” button appears on the left side of the dashboard
-When clicking find team button a list of teams from around the users area is displayed with a join button next to each team
+* A “find team” button appears on the left side of the dashboard
+* When clicking find team button a list of teams from around the users area is displayed with a join button next to each team
 
 
 User story #10) As a user I should be able to invite my friends to join my team via a text message and email so that I can play with my friends who may not have the app.
-A button appears on the dashboard to “invite friends”
-The button opens a window to enter a friends phone or email
-An email or text message is sent to the user to invite them to sign up for the service
+* A button appears on the dashboard to “invite friends”
+* The button opens a window to enter a friends phone or email
+* An email or text message is sent to the user to invite them to sign up for the service
 
 
 
