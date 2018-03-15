@@ -12,7 +12,7 @@ Email: bholland@csumb.edu
 Github: https://github.com/BenjaminHolland
 Slack: @Ben Holland
 
-Jason Sagisi, INSERT YOUR ROLE
+Jason Sagisi, Project Manager
 Email: jsagisi@csumb.edu
 Github: https://github.com/Jsagisi
 Slack: @JasonS
@@ -72,19 +72,19 @@ For milestone 2 we will improve the style and appearance of the web page to make
 
 User Story #1) As a user I should be able to search for locations on the map, so that I can quickly find the location I am looking for.
 
-A search bar is present on screen where I can enter the name or address of a location
-When I click enter the map centers on the entered area and a marker is displayed on the map for the location
-If no location is found an error message is displayed
+* A search bar is present on screen where I can enter the name or address of a location
+* When I click enter the map centers on the entered area and a marker is displayed on the map for the location
+* If no location is found an error message is displayed
 
 User Story #2) As a user I should be able to see a list of current pick up games happening in my area, so that I can find a game to join.
-A list of current pickup games is displayed on the left side of the screen including location, time and number of players, and which sport
-An icon is displayed over locations on the map indicating that a game is happening or scheduled at this location
+* A list of current pickup games is displayed on the left side of the screen including location, time and number of players, and which sport
+* An icon is displayed over locations on the map indicating that a game is happening or scheduled at this location
 
 User Story #3) As a user I should be able to start a new pickup game at a location and indicate which sport, time, and number of players so that I can find a game to join when none are listed.
-A list of current pickup games in displayed on the left side of the screen. There is an add button on the top of the list to create a new game
-When the add button is clicked a form appears asking the user to fill out information of the game
-When clicking on a location on the map, an add button appears 
-When click on add button a form appears asking user to fill out information on the game.
+* A list of current pickup games in displayed on the left side of the screen. There is an add button on the top of the list to create a new game
+* When the add button is clicked a form appears asking the user to fill out information of the game
+* When clicking on a location on the map, an add button appears 
+* When click on add button a form appears asking user to fill out information on the game.
 
 User Story #4) As a user I should be able to send messages to other players in my area so that I can invite them to a game, add them as a friend, or invite them to my team.
 * A chat box is displayed at the bottom of the screen 
@@ -108,9 +108,9 @@ User story #7) As a user I should be able to choose a casual match or competitiv
 * Casual mode will have the option to randomize teams.
 
 User story #8) As a user I should be a able to notify people that someone’s looking for a game so that it increases the chances of finding a game.
-Users will be notified what park is requesting games.
-Information on the sport and game mode is shown.
-Having options to turn off notifications.
+* Users will be notified what park is requesting games.
+* Information on the sport and game mode is shown.
+* Having options to turn off notifications.
 
 User story #9) As a user I should be able to form a team with other users so that we can compete with other teams in our area and track our statistics
 * A “find team” button appears on the left side of the dashboard
