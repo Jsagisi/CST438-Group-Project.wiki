@@ -19,8 +19,8 @@ Slack: @JasonS
 
 Anders Kjoelberg, INSERT YOUR ROLE
 Email: akjoelberg@csumb.edu
-Github: YOUR GITHUB
-Slack: YOUR SLACK
+Github: https://github.com/AndersKjoelberg
+Slack: @Anders Kjoelberg
 
 ### Deliverable 
 
@@ -121,6 +121,5 @@ User story #10) As a user I should be able to invite my friends to join my team 
 * A button appears on the dashboard to “invite friends”
 * The button opens a window to enter a friends phone or email
 * An email or text message is sent to the user to invite them to sign up for the service
-
 
 
